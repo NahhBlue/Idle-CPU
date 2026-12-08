@@ -2,6 +2,10 @@
 
 Thanks for helping with Idle CPU!
 
+## Codespaces
+Prefer not to install anything? Click **Code → Codespaces → Create codespace** on the repo page, or use the badge in the README. The game starts automatically in the preview pane.
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/USERNAME/REPO)
+
 ## Setup
 
 No install or build step is needed. Serve the folder and open it in a browser:
