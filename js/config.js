@@ -34,6 +34,12 @@ export const CONFIG = {
     { name: "Era 3: Enterprise Server Blade", at: 150000 },
     { name: "Era 4: Hyperscale AI Cluster", at: 2e7 },
     { name: "Era 5: Quantum Supercomputer", at: 5e9 }
+    // all era's past this are all fictonal :)
+    { name: "Era 6: Photonic Neural Mesh", at: 1.5e12 }
+    { name: "Era 7: Zero-Point Void Matrix", at: 5e14 }
+    { name: "Era 8: Dyson Sphere Matrioshka Brain", at: 2e17 }
+    { name: "Era 9: Chrono-Casual Core", at: 1e20 }
+    { name: "Final Era: Ontological Reality Engine", at: 5e30 }
   ],
 
   // work = cycles of compute needed, pay = base payout, ai = boosted by Tensor Units
