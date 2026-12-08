@@ -18,12 +18,12 @@ export const CONFIG = {
   // cost = baseCost * costMult^(level - startLv); stat(level) = raw value shown on card
   // msOutput: true -> milestone 2x multiplies the stat; false -> multiplies compute speed instead
   upgrades: [
-    { id: "cores",   name: "Cores",          startLv: 1, baseCost: 15, costMult: 1.55, unit: "cores",   msOutput: false, stat: l => l,            desc: "More parallel processing power." },
-    { id: "clock",   name: "Clock Speed",    startLv: 0, baseCost: 25, costMult: 1.6,  unit: "GHz",     msOutput: false, stat: l => 1 + l * 0.25, desc: "Faster compute, more heat and watts." },
-    { id: "ram",     name: "RAM & Cache",    startLv: 0, baseCost: 60, costMult: 1.7,  unit: "× pay",   msOutput: true,  stat: l => 1 + l * 0.15, desc: "Contract payout multiplier; +1 queue slot every 5 levels (max 3)." },
-    { id: "cooling", name: "Cooling",        startLv: 0, baseCost: 40, costMult: 1.6,  unit: "°C cool", msOutput: true,  stat: l => 4 + l * 4,    desc: "Heat dissipation. Tier changes every 5 levels." },
-    { id: "psu",     name: "Power Supply",   startLv: 0, baseCost: 50, costMult: 1.55, unit: "W max",   msOutput: true,  stat: l => 100 + l * 35, desc: "Exceeding Max W causes a 40% brownout penalty." },
-    { id: "uplink",  name: "Network Uplink", startLv: 0, baseCost: 80, costMult: 1.75, unit: "Gbps",    msOutput: true,  stat: l => 0.5 + l * 0.5, desc: "Unlocks and downloads higher-tier contracts faster." }
+    { id: "cores",   name: "Cores",          startLv: 1, baseCost: 15, costMult: 1.25, unit: "cores",   msOutput: false, stat: l => l,            desc: "More parallel processing power." },
+    { id: "clock",   name: "Clock Speed",    startLv: 0, baseCost: 25, costMult: 1.35,  unit: "GHz",     msOutput: false, stat: l => 1 + l * 0.25, desc: "Faster compute, more heat and watts." },
+    { id: "ram",     name: "RAM & Cache",    startLv: 0, baseCost: 100, costMult: 1.65,  unit: "× pay",   msOutput: true,  stat: l => 1 + l * 0.15, desc: "Contract payout multiplier; +1 queue slot every 5 levels (max 3)." },
+    { id: "cooling", name: "Cooling",        startLv: 0, baseCost: 50, costMult: 1.6,  unit: "°C cool", msOutput: true,  stat: l => 4 + l * 4,    desc: "Heat dissipation. Tier changes every 5 levels." },
+    { id: "psu",     name: "Power Supply",   startLv: 0, baseCost: 60, costMult: 1.55, unit: "W max",   msOutput: true,  stat: l => 100 + l * 35, desc: "Exceeding Max W causes a 40% brownout penalty." },
+    { id: "uplink",  name: "Network Uplink", startLv: 0, baseCost: 80, costMult: 1.5, unit: "Gbps",    msOutput: true,  stat: l => 0.5 + l * 0.5, desc: "Unlocks and downloads higher-tier contracts faster." }
   ],
   coolingTiers: ["Passive Heatsink", "Dual Fan", "AIO Liquid", "Custom Loop", "LN2 Sub-Zero"],
 
