@@ -4,7 +4,7 @@
 
 A cyber-industrial idle tycoon game built with vanilla HTML, CSS and JavaScript. No frameworks, no build step, no dependencies.
 
-[![Play](https://img.shields.io/badge/▶_PLAY_NOW-00f0ff?style=for-the-badge&labelColor=0b0e14)](not here yet)
+[![Play](https://img.shields.io/badge/▶_PLAY_NOW-00f0ff?style=for-the-badge&labelColor=0b0e14)](https://nahhblue.github.io/Idle-CPU/)
 
 ![Vanilla JS](https://img.shields.io/badge/JavaScript-ES6_modules-ffaa00?labelColor=0b0e14)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-00ff88?labelColor=0b0e14)
