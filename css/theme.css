@@ -1,0 +1,30 @@
+/* === THEME: colors, fonts, spacing === */
+:root {
+  --bg: #06090a;
+  --card: #0d1514;
+  --border: #1f2e2b;
+  --cyan: #5ec8ff;
+  --green: #3dff8b;
+  --amber: #ffb02e;
+  --red: #ff4d6d;
+  --text: #e4f0ea;
+  --muted: #7f948e;
+  --font: "Segoe UI", system-ui, -apple-system, sans-serif;
+  --gap: 12px;
+  --radius: 14px;
+}
+
+/* --- Base dark mode with a faint blueprint grid --- */
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+body {
+  margin: 0;
+  background: var(--bg) linear-gradient(rgba(61,255,139,.03) 1px, transparent 1px) 0 0 / 100% 30px;
+  color: var(--text);
+  font: 14px var(--font);
+  font-variant-numeric: tabular-nums; /* steady digits for live numbers */
+}
+h1 { margin: 0; color: var(--green); font-size: 20px; letter-spacing: 3px; text-shadow: 0 0 12px rgba(61,255,139,.5); }
+h2 { margin: 0 0 8px; font-size: 13px; color: var(--amber); text-transform: uppercase; letter-spacing: 2px; }
+.muted { color: var(--muted); font-size: 12px; }
+.warn { color: var(--red); }
+.ok { color: var(--green); }
