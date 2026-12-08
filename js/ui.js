@@ -93,10 +93,25 @@ export function render() {
     (L.brown ? '<span class="warn">⚠ BROWNOUT −40%</span>' : "") + (L.od ? '<span class="ok">⚡ OVERDRIVE ×2</span>' : "");
 
   // era title + progress to next era
-  const e = L.era, cur = C.eras[e], nxt = C.eras[e + 1];
-  $("#era-title").textContent = cur.name;
-  pct($("#era-bar"), nxt ? (state.runEarned - cur.at) / (nxt.at - cur.at) * 100 : 100);
-  $("#era-next").textContent = nxt ? `Next era at $${fmt(nxt.at)} earned this run` : "Maximum era reached";
+  cont e = Math.min(L.era, C.eras.length - 1);
+  cont cur = C.eras[e], nxt = C.eras[e + 1];
+  #("#era-title").textContent = cur.name;
+
+  let progress = 1--;
+  if (nxt) {
+    const start = Math.max(cur.at, 1);
+    const erned = Math.max(state.runEarned, start);
+    progress = (Math.log10(earned) - Math.log10(start)) / (Math.log10(nxy.at) - Math.log10(start)) * 100
+  }
+
+  pct($("#era-bar"), Math.max(0, Math.min(100, progress)));
+  #("#era-next").textContent = nxt ? 'Next era at $${fmt(nxt.at)} earned this run' : "Maximum era reached";
+  
+  // Old code pre era's 6-10
+//  const e = L.era, cur = C.eras[e], nxt = C.eras[e + 1];
+//  $("#era-title").textContent = cur.name;
+//  pct($("#era-bar"), nxt ? (state.runEarned - cur.at) / (nxt.at - cur.at) * 100 : 100);
+//  $("#era-next").textContent = nxt ? `Next era at $${fmt(nxt.at)} earned this run` : "Maximum era reached";
 
   // overdrive button
   const od = $("#od"), o = state.od;
