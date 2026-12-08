@@ -44,7 +44,7 @@ You start with a hobbyist breadboard and a single core. Click the chip, buy upgr
 
 ## Play
 
-**Online:** https://USERNAME.github.io/REPO/
+**Online:** https://nahhblue.github.io/Idle-CPU/
 
 **Locally:** ES modules don't load from `file://`, so serve the folder with any static server:
 
