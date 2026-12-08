@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06090a">
+  <title>Idle CPU</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+  <header>
+    <h1>⬢ IDLE CPU</h1>
+    <div class="stats">
+      <span>$<b id="cash">0</b></span>
+      <span>Cycles <b id="cycles">0</b></span>
+      <span>Wafers <b id="wafers">0</b></span>
+    </div>
+    <div class="tools">
+      <button class="btn small" id="btn-export">Export</button>
+      <button class="btn small" id="btn-import">Import</button>
+      <button class="btn small danger" id="btn-reset">Reset</button>
+    </div>
+  </header>
+  <div id="banner" class="banner" hidden></div>
+
+  <main class="grid">
+    <!-- LEFT: rig board + quick-buy dock (dock is pinned to the bottom on mobile) -->
+    <section class="col">
+      <div class="card">
+        <canvas id="chip"></canvas>
+        <div id="era-title" class="era-title"></div>
+        <div class="bar"><i id="era-bar"></i></div>
+        <div id="era-next" class="muted"></div>
+        <button class="btn od" id="od"></button>
+      </div>
+      <div class="dock" id="dock"></div>
+    </section>
+
+    <!-- CENTER: telemetry + contracts -->
+    <section class="col">
+      <div class="card">
+        <h2>Live Telemetry</h2>
+        <div id="metrics"></div>
+        <div id="alerts" class="alerts"></div>
+      </div>
+      <div class="card">
+        <div class="row">
+          <h2>Client Contracts</h2>
+          <label class="muted"><input type="checkbox" id="auto"> Auto-Accept</label>
+        </div>
+        <div id="contract-next" class="muted"></div>
+        <div id="contracts"></div>
+      </div>
+    </section>
+
+    <!-- RIGHT: tabbed console -->
+    <section class="col">
+      <nav class="tabs" id="tabs">
+        <button class="tab active" data-tab="hardware">Hardware</button>
+        <button class="tab" data-tab="research">Research</button>
+        <button class="tab" data-tab="datacenter">Data Center</button>
+        <button class="tab" data-tab="prestige">Prestige</button>
+      </nav>
+      <div class="panel" id="panel-hardware"><div class="lock" hidden></div><div class="body"></div></div>
+      <div class="panel" id="panel-research" hidden><div class="lock"></div><div class="body"></div></div>
+      <div class="panel" id="panel-datacenter" hidden><div class="lock"></div><div class="body"></div></div>
+      <div class="panel" id="panel-prestige" hidden><div class="lock"></div><div class="body"></div></div>
+    </section>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
